@@ -18,6 +18,8 @@ I'm a Computer Engineering student at **UET Taxila** (2023–2027) and an aspiri
 
 ### [NetPulse AI](https://github.com/abdullacaad/netpulse-ai)
 
+<img src="assets/netpulse-flow.svg" alt="NetPulse AI pipeline: simulate, monitor, detect, store" width="100%">
+
 Network monitoring for internet service providers, built to spot anomalies and trace their likely cause.
 
 - Simulated ISP topology with injectable faults
@@ -29,17 +31,15 @@ Network monitoring for internet service providers, built to spot anomalies and t
 
 ### WABI: WhatsApp Business Intelligence and Follow-Up Management
 
+<img src="assets/wabi-flow.svg" alt="WABI planned pipeline: upload, understand, flag, act" width="100%">
+
 A team of four is building a platform that helps small businesses find leads, complaints and pending follow-ups in exported WhatsApp chats, including Roman Urdu messages. Draft replies are sent only after human approval.
 
 `React` `Tailwind` `FastAPI` `PostgreSQL` `scikit-learn` `Docker`
 
 <img src="assets/toolbox.svg" alt="Toolbox">
 
-**Languages:** Python · C++ · HTML, CSS, JavaScript
-
-**Tools:** Git · GitHub · SQLite
-
-**Focus areas:** Cloud · Containers · CI/CD · Infrastructure as Code · Monitoring
+<img src="assets/stack.svg" alt="Languages: Python, C++, HTML, CSS, JavaScript. Tools: Git, GitHub, SQLite. Focus: cloud, containers, CI/CD, infrastructure as code, monitoring" width="100%">
 
 ## Currently
 
