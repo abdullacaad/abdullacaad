@@ -1,47 +1,75 @@
-<p align="center"><img src="assets/banner.svg" alt="Muhammad Abdullah Saad, Computer Engineering student at UET Taxila" width="100%"></p>
+# Muhammad Abdullah Saad
 
-<p align="center">
-<a href="https://github.com/abdullacaad"><img src="assets/github.svg" alt="GitHub: abdullacaad"></a>
-<a href="https://abdullacaad.github.io/saad-devops"><img src="assets/portfolio.svg" alt="Portfolio"></a>
-<a href="https://github.com/abdullacaad/netpulse-ai"><img src="assets/netpulse.svg" alt="Project: NetPulse AI"></a>
-</p>
+Computer Engineering student at **UET Taxila** (2023–2027) building DevOps and
+cloud systems: containerised services, CI/CD pipelines, Kubernetes/GitOps
+delivery, and monitoring that shows its evidence.
 
----
+[Portfolio](https://abdullacaad.github.io/saad-devops) ·
+[LinkedIn](https://www.linkedin.com/in/abdullacaad) ·
+[Email](mailto:mabdullahsaadofficial@gmail.com)
 
-<img src="assets/about.svg" alt="About Me">
+## Featured projects
 
-I'm a Computer Engineering student at **UET Taxila** (2023–2027) and an aspiring DevOps engineer. I'm learning to build software that can be tested, shipped and monitored, with a focus on cloud, containers and automation.
+### [KubeGitOps](https://github.com/abdullacaad/kubegitops)
+Local GitOps platform: FastAPI API, worker, Nginx frontend and Streamlit
+dashboard delivered with Helm, Kustomize overlays (dev/staging/prod) and
+Argo CD, monitored with Prometheus/Grafana. GitHub Actions CI lints, tests,
+renders Helm/Kustomize, Trivy-scans and publishes four images to GHCR.
+Live-cluster verification in progress — limitations are documented in the repo.
 
-<img src="assets/projects.svg" alt="Projects">
-
-## Featured project
+![KubeGitOps dashboard](https://raw.githubusercontent.com/abdullacaad/kubegitops/main/docs/screenshots/dashboard.png)
 
 ### [NetPulse AI](https://github.com/abdullacaad/netpulse-ai)
+ISP network monitoring on a simulated 30-node topology: latency/packet-loss
+collection into SQLite, tiered thresholds, and per-target median/MAD anomaly
+detection with persisted evidence. 105 tests; 5 of 7 MVP stages merged via
+issues and pull requests. Root-cause diagnosis and dashboard completion are
+the open stages.
 
-<img src="assets/netpulse-flow.svg" alt="NetPulse AI pipeline: simulate, monitor, detect, store" width="100%">
+### [OpsBoard](https://github.com/abdullacaad/opsboard)
+DevOps operations dashboard (FastAPI + Streamlit console, Docker Compose,
+GitHub Actions) with real host metrics via psutil and clearly-labelled
+simulated traffic.
 
-Network monitoring for internet service providers, built to spot anomalies and trace their likely cause.
+![OpsBoard console](https://raw.githubusercontent.com/abdullacaad/opsboard/main/docs/screenshots/metrics-dark.png)
 
-- Simulated ISP topology with injectable faults
-- Latency and packet-loss monitoring with tiered thresholds
-- Anomaly detection against learned per-target baselines (median/MAD), stored with evidence in SQLite
-- Developed through issues, milestones and pull requests
+## More projects
 
-## Final year project (in progress)
+| Project | What it does | Tech |
+|---|---|---|
+| [PulseOps](https://github.com/abdullacaad/pulseops) | Cloud-native service with CI/CD to GHCR, Terraform (LocalStack), Prometheus/Grafana | FastAPI, Docker, GitHub Actions, Terraform |
+| [Terraform AWS Infrastructure](https://github.com/abdullacaad/terraform-aws-infrastructure) | Reusable VPC/subnets/EC2/security-groups modules, Ansible, $0 LocalStack demo | Terraform, AWS, Ansible |
+| [Predictive Maintenance](https://github.com/abdullacaad/predictive-maintenance-power-transformers) | Transformer DGA fault prediction, 5 models compared | Python, Streamlit, scikit-learn |
+| [Delivery Pipeline](https://github.com/abdullacaad/delivery-pipeline) | Automated delivery with rollback demo | GitHub Actions, Docker, Trivy, GHCR |
+| [DevSecOps Pipeline](https://github.com/abdullacaad/devsecops-pipeline) | CI gates that block vulnerable code/containers | Gitleaks, Trivy, SonarQube |
+| [Delivery Monitoring](https://github.com/abdullacaad/delivery-monitoring) | Metrics/alerting stack | Prometheus, Grafana, Alertmanager, Compose |
 
-### WABI: WhatsApp Business Intelligence and Follow-Up Management
+## Final year project — WABI (in progress, private repo)
+WhatsApp Business Intelligence for SMEs: analyses exported WhatsApp chats for
+leads, missed follow-ups and complaints, with human-approved reply drafts.
+My role: backend, database and NLP. Foundation verified end to end
+(upload → parser → PostgreSQL); intent-classification baseline next.
+Stack: FastAPI, React, PostgreSQL, Docker.
 
-<img src="assets/wabi-flow.svg" alt="WABI planned pipeline: upload, understand, flag, act" width="100%">
+## Tech stack
+- **Languages:** Python, C++, JavaScript, HTML/CSS, Shell
+- **DevOps/Cloud:** Docker, Kubernetes, Helm, Kustomize, Argo CD, Terraform,
+  GitHub Actions, Prometheus, Grafana, Linux
+- **Backend/Data:** FastAPI, Flask, PostgreSQL, SQLite, Streamlit
 
-A team of four is building a platform that helps small businesses find leads, complaints and pending follow-ups in exported WhatsApp chats, including Roman Urdu messages. Draft replies are sent only after human approval.
-
-`React` `Tailwind` `FastAPI` `PostgreSQL` `scikit-learn` `Docker`
-
-<img src="assets/toolbox.svg" alt="Toolbox">
-
-<img src="assets/stack.svg" alt="Languages: Python, C++, HTML, CSS, JavaScript. Tools: Git, GitHub, SQLite. Focus: cloud, containers, CI/CD, infrastructure as code, monitoring" width="100%">
+## Evidence
+- 13 Coursera certificates incl. IBM DevOps Capstone, Containers
+  (Docker/Kubernetes/OpenShift), Linux, Git/GitHub — listed on LinkedIn
+- 3 merged pull requests to [Pakistan-EarthWatch](https://github.com/rafay-os/Pakistan-EarthWatch)
+- NetPulse AI: 105 tests across simulator, storage, monitoring, anomaly detection
+- KubeGitOps: CI green on main (lint, tests, Helm/Kustomize render, Trivy gate)
 
 ## Currently
+- Closing the KubeGitOps loop on a local kind cluster
+- NetPulse AI root-cause diagnosis (stage 6)
+- WABI intent-classification baseline
 
-- Building NetPulse AI and WABI
-- Getting deeper into DevOps practice
+## Contact
+[LinkedIn](https://www.linkedin.com/in/abdullacaad) ·
+[Portfolio](https://abdullacaad.github.io/saad-devops) ·
+mabdullahsaadofficial@gmail.com
