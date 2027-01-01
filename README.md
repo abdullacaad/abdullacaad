@@ -130,8 +130,13 @@ FastAPI service with `/health` and `/metrics`, JSON logging, non-root Docker, CI
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abdullacaad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullacaad&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdullacaad&theme=tokyonight" width="100%" alt="GitHub profile details" />
+
+<br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdullacaad&theme=tokyonight" alt="GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdullacaad&theme=tokyonight" alt="Repos per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdullacaad&theme=tokyonight" alt="Most commit language" />
 
 <br/>
 
@@ -140,10 +145,6 @@ FastAPI service with `/health` and `/metrics`, JSON logging, non-root Docker, CI
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdullacaad&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=abdullacaad&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
 </div>
 
