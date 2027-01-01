@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:22d3ee&height=220&section=header&text=Muhammad%20Abdullah%20Saad&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Platform%20Engineering&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Abdullah Saad — DevOps and Cloud" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:164e63,100:0891b2&height=220&section=header&text=Muhammad%20Abdullah%20Saad&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Platform%20Engineering&descSize=20&descAlignY=58" width="100%" alt="Muhammad Abdullah Saad — DevOps and Cloud" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+CI%2FCD+pipelines+that+ship+safely;Kubernetes+%2B+GitOps+%2B+Argo+CD;Terraform+infrastructure+as+code;Prometheus+%2B+Grafana+observability;Computer+Engineering+%40+UET+Taxila+%2727" alt="Typing animation: DevOps focus areas" /></a>
 
@@ -160,7 +160,7 @@ FastAPI service with `/health` and `/metrics`, JSON logging, non-root Docker, CI
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0e7490,100:0f172a&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:164e63,100:020617&height=110&section=footer" width="100%" alt="Footer wave" />
 
 **Build → Test → Ship → Monitor → Improve**
 
