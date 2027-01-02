@@ -86,7 +86,7 @@ FastAPI producer with payment, inventory and completion workers over **Redpanda/
 <summary><b>NetPulse AI: details</b></summary>
 <br/>
 
-Monitoring and anomaly detection on a simulated 30-node ISP topology: latency/packet-loss collection into SQLite, tiered thresholds, and per-target median/MAD anomaly detection with persisted evidence. **105 tests; 5 of 7 MVP stages merged** via issues and pull requests. Root-cause diagnosis and dashboard completion are the open stages.
+Monitoring and anomaly detection on a simulated 30-node ISP topology: latency/packet-loss collection into SQLite, tiered thresholds, and per-target median/MAD anomaly detection with persisted evidence. **118 tests; 7/7 MVP stages complete** via issues and pull requests. Root-cause diagnosis and dashboard are done.
 
 [Open repository](https://github.com/abdullacaad/netpulse-ai)
 
@@ -178,7 +178,7 @@ FastAPI service with `/health` and `/metrics`, JSON logging, non-root Docker, CI
 
 | Evidence | Detail |
 |---|---|
-| Automated tests | NetPulse AI: 105, StreamForge: 41, OpsBoard: 24, KubeGitOps: 20. CI status is stated per repo. |
+| Automated tests | NetPulse AI: 118, StreamForge: 41, OpsBoard: 24, KubeGitOps: 20. CI status is stated per repo. |
 | Open-source work | 3 merged pull requests to [Pakistan-EarthWatch](https://github.com/rafay-os/Pakistan-EarthWatch) |
 | Certifications | 13 Coursera certificates including IBM DevOps Capstone, Containers (Docker/Kubernetes/OpenShift), Linux and Git/GitHub, listed on [LinkedIn](https://www.linkedin.com/in/abdullacaad) |
 | Live deployment | PulseOps with public health endpoint and Swagger docs |
